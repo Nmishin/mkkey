@@ -46,7 +46,6 @@ key.
 - A FIDO2 security key with ed25519 support (YubiKey firmware 5.2.3 or later)
   and a FIDO2 PIN. To set a PIN: `ykman fido access change-pin`
 - Python 3.11 or later
-- OpenSSH 8.2 or later, built with FIDO support
 
 ## Usage
 
